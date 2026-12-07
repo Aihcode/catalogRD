@@ -1,0 +1,6 @@
+{
+  "name": "CatálogoRD — Supermercados de República Dominicana",
+  "description": "Buscador web de productos en supermercados de República Dominicana con precios en RD$, marcas, categorías, eliminación de duplicados y exportación a Excel con imágenes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
